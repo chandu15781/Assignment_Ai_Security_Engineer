@@ -1,0 +1,4 @@
+*.db
+schedule.json
+__pycache__/
+
